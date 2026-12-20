@@ -9,6 +9,7 @@
     "start": "rm -rf dist && node scripts/sync-version.mjs && node scripts/generate-icons.mjs && node scripts/build.mjs --watch",
     "build": "rm -rf dist archive.zip && node scripts/sync-version.mjs && tsc --noEmit && node scripts/build.mjs && node scripts/generate-icons.mjs && sh scripts/zip.sh",
     "build:dev": "rm -rf dist && node scripts/sync-version.mjs && tsc --noEmit && node scripts/build.mjs && node scripts/generate-icons.mjs",
+    "bump": "node scripts/bump.mjs",
     "icons": "node scripts/generate-icons.mjs",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
