@@ -36,7 +36,7 @@ kintone で「n件の新着コメントがあります」のバナーが出た�
 
 Chrome Web Store への提出は GitHub Actions（`.github/workflows/release.yml`）で自動化しています。
 
-1. `pnpm bump <major|minor|patch>` で `package.json` と `manifest.json` の version を上げ、PR を作る（Claude Code では `/bump-version` で PR 作成まで行えます）
+1. `pnpm bump <major|minor|patch>` で `package.json` と `manifest.json` の version を上げ、PR を作る（Claude Code では「リリースしたい」と頼むか `/bump-version` を実行すると、前回のリリースからの変更を見て上げる桁を提案し、PR の作成まで行います）
 2. PR を main にマージすると、その version のタグがまだ無ければ、ビルド → Chrome Web Store へのアップロードと審査への提出 → タグの作成までが自動で行われる
 3. 審査を通過すると自動で公開される
 
