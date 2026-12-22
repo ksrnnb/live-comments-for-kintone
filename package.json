@@ -4,7 +4,7 @@
   "private": true,
   "license": "MIT",
   "description": "kintone の新着コメント通知バナーを自動でクリックして展開する Chrome 拡張",
-  "packageManager": "pnpm@10.33.0",
+  "packageManager": "pnpm@10.34.9",
   "scripts": {
     "start": "rm -rf dist && node scripts/sync-version.mjs && node scripts/generate-icons.mjs && node scripts/build.mjs --watch",
     "build": "rm -rf dist archive.zip && node scripts/sync-version.mjs && tsc --noEmit && node scripts/build.mjs && node scripts/generate-icons.mjs && sh scripts/zip.sh",
